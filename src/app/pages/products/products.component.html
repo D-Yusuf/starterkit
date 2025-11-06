@@ -1,3 +1,13 @@
-<p>
-  products works!
-</p>
+<div>
+  <button (click)="addProduct()">Add</button>
+  <hr>
+
+  <div *ngFor="let product of products">  <div *ngFor="let product of products">
+    <button (click)="editProduct(product.id)">Edit</button>
+    <button>Delete</button>
+    <div *ngFor="let key of product | keys">
+      <p><strong>{{ key }}:</strong> {{ product[key] }}</p>
+    </div>
+    <hr>
+  
+</div>

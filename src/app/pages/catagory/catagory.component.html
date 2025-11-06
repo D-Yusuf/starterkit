@@ -1,3 +1,6 @@
-<p>
-  catagory works!
-</p>
+  <div *ngFor="let catagory of catagories">
+    <div *ngFor="let key of catagory | keys">
+      <p><strong>{{ key }}:</strong> {{ catagory[key] }}</p>
+    </div>
+    <hr>
+  </div>
